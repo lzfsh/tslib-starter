@@ -1,0 +1,36 @@
+{
+  "name": "tslib-starter",
+  "version": "0.0.0",
+  "description": "description",
+  "author": "lzfsh",
+  "keywords": [],
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "tsx src/index.ts",
+    "test": "vitest",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@eslint/js": "catalog:linter",
+    "@types/node": "catalog:linter",
+    "eslint": "catalog:linter",
+    "eslint-config-prettier": "catalog:linter",
+    "eslint-plugin-prettier": "catalog:linter",
+    "globals": "catalog:linter",
+    "prettier": "catalog:linter",
+    "tsup": "catalog:bunlder",
+    "tsx": "catalog:tools",
+    "typescript": "catalog:linter",
+    "typescript-eslint": "catalog:linter"
+  }
+}

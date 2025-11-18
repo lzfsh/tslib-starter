@@ -1,0 +1,15 @@
+catalogs:
+  bunlder:
+    tsup: ^8.5.1
+  linter:
+    '@eslint/js': ^9.39.1
+    '@types/node': ^22.19.1
+    eslint: ^9.39.1
+    eslint-config-prettier: ^10.1.8
+    eslint-plugin-prettier: ^5.5.4
+    globals: ^16.5.0
+    prettier: ^3.6.2
+    typescript: ^5.9.3
+    typescript-eslint: ^8.47.0
+  tools:
+    tsx: ^4.20.6
